@@ -10,17 +10,17 @@
   </p>
 </div>
 
-Tokio is an open-source desktop app for Windows, macOS and Linux that connects to your TikTok LIVE.
+<div align="center">
+  <p>Tokio is an open-source desktop app for Windows, macOS and Linux.</p>
+</div>
 
-## Features
+<div align="center">
+  Contributions are welcome. Read the <a href="https://github.com/tokio-app/tokio/blob/main/CONTRIBUTING.md">contributing guide</a> and the <a href="https://github.com/tokio-app/tokio/blob/main/CODE_OF_CONDUCT.md">code of conduct</a> before opening a pull request.
+</div>
 
-- **Text-to-speech**: reads chat aloud with TikTok, Edge or system voices.
-- **Music requests**: viewers queue songs from YouTube or Spotify through chat.
-- **Alerts**: plays a sound for follows, gifts, shares and other events.
-- **Overlays**: browser sources for OBS, TikTok LIVE Studio and other streaming apps.
+<br>
+<br>
 
-## Contributing
-
-Contributions are welcome. Read the [contributing guide](https://github.com/tokio-app/tokio/blob/main/CONTRIBUTING.md) and the [code of conduct](https://github.com/tokio-app/tokio/blob/main/CODE_OF_CONDUCT.md) before opening a pull request.
-
-<sub>Tokio is not affiliated with or endorsed by TikTok or ByteDance.</sub>
+<div align="center">
+  <sub>Tokio is not affiliated with or endorsed by TikTok or ByteDance.</sub>
+</div>
