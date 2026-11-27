@@ -22,5 +22,5 @@
 <br>
 
 <div align="center">
-  <sub>Tokio is not affiliated with or endorsed by TikTok or ByteDance.</sub>
+  <sub>Tokio is not affiliated with or endorsed by TikTok, ByteDance, Twitch, YouTube, Google or Kick.</sub>
 </div>
