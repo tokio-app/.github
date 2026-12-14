@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="icon.png" alt="Tokio logo" width="96" />
+  <img src="icon-1.png" alt="Tokio logo" width="96" />
   <h1>Tokio</h1>
   <p>Make your LIVE react to chat, gifts, likes and more.</p>
   <p>
